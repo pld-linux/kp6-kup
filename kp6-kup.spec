@@ -1,7 +1,7 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeplasmaver	6.8.2
+%define		kdeplasmaver	6.8.3
 %define		qtver		6.10.0
 %define		kfver		6.31.0
 %define		kpname		kup
@@ -9,12 +9,12 @@
 Summary:	Software for backup
 Summary(pl.UTF-8):	Program do backupu
 Name:		kp6-%{kpname}
-Version:	6.8.2
+Version:	6.8.3
 Release:	1
 License:	GPL v2+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/plasma/%{kdeplasmaver}/%{kpname}-%{version}.tar.xz
-# Source0-md5:	78e64161dbc754eac29a76f88370add5
+# Source0-md5:	cb7fe7044841d37cbdd559ddb509fd99
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	gettext-tools
