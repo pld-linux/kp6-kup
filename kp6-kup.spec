@@ -10,7 +10,7 @@ Summary:	Software for backup
 Summary(pl.UTF-8):	Program do backupu
 Name:		kp6-%{kpname}
 Version:	6.8.4
-Release:	1
+Release:	2
 License:	GPL v2+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/plasma/%{kdeplasmaver}/%{kpname}-%{version}.tar.xz
